@@ -1,0 +1,447 @@
+[
+  {
+    "lead_id": "L-1001",
+    "category": "new_service_inquiry",
+    "service_line": "home_care",
+    "tier": "hot",
+    "score": 100,
+    "summary": "[HOT] new service inquiry — In-home elderly care, urgent, ~1500 budget, maria.alvarez@gmail.com",
+    "suggested_reply": "Hi Maria Alvarez, thanks for reaching out about In-home elderly care. I'd love to help — could you share a couple of details (timing and what you're hoping for) so I can point you to the right option? Happy to hop on a quick call as well.",
+    "classification_confidence": 0.68,
+    "validation": {
+      "confidence": 0.808,
+      "needs_review": false,
+      "reasons": [],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1001",
+      "name": "Maria Alvarez",
+      "email": "maria.alvarez@gmail.com",
+      "email_valid": true,
+      "phone": "4155550192",
+      "phone_valid": true,
+      "service_type": "In-home elderly care",
+      "message": "Hi, I need a caregiver for my 82-year-old mother a few days a week. She needs help with meals and medication. We'd like to start as soon as possible. Budget around $1,500/month.",
+      "message_len": 177,
+      "budget_amount": 1500.0,
+      "urgency": "urgent",
+      "source": "website_form",
+      "submitted_at": "2026-07-14T09:12:00"
+    },
+    "signals": {
+      "valid_email": 20,
+      "valid_phone": 15,
+      "new_inquiry": 20,
+      "named_service": 8,
+      "detailed_message": 10,
+      "urgency": 25,
+      "has_budget": 12
+    }
+  },
+  {
+    "lead_id": "L-1002",
+    "category": "new_service_inquiry",
+    "service_line": "cleaning",
+    "tier": "hot",
+    "score": 91,
+    "summary": "[HOT] new service inquiry — Office cleaning, soon, dcho@work-mail.co",
+    "suggested_reply": "Hi Daniel Cho, thanks for reaching out about Office cleaning. I'd love to help — could you share a couple of details (timing and what you're hoping for) so I can point you to the right option? Happy to hop on a quick call as well.",
+    "classification_confidence": 0.95,
+    "validation": {
+      "confidence": 0.93,
+      "needs_review": false,
+      "reasons": [],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1002",
+      "name": "Daniel Cho",
+      "email": "dcho@work-mail.co",
+      "email_valid": true,
+      "phone": "2125550148",
+      "phone_valid": true,
+      "service_type": "Office cleaning",
+      "message": "Looking for a weekly office cleaning service for a 2,000 sq ft space. Can you send pricing this week?",
+      "message_len": 101,
+      "budget_amount": null,
+      "urgency": "soon",
+      "source": "google",
+      "submitted_at": "2026-07-14T09:20:00"
+    },
+    "signals": {
+      "valid_email": 20,
+      "valid_phone": 15,
+      "new_inquiry": 20,
+      "named_service": 8,
+      "detailed_message": 10,
+      "urgency": 18
+    }
+  },
+  {
+    "lead_id": "L-1003",
+    "category": "billing_question",
+    "service_line": "general",
+    "tier": "cold",
+    "score": 43,
+    "summary": "[COLD] billing question — general, priya@example.com",
+    "suggested_reply": "Hi Priya N., thanks for flagging this. I'm looking into your billing question now and will follow up shortly with details. If you have an invoice or order number handy, that will speed things up.",
+    "classification_confidence": 0.95,
+    "validation": {
+      "confidence": 0.87,
+      "needs_review": false,
+      "reasons": [],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1003",
+      "name": "Priya N.",
+      "email": "priya@example.com",
+      "email_valid": true,
+      "phone": "",
+      "phone_valid": false,
+      "service_type": "",
+      "message": "I was charged twice on my last invoice #4471 and need a refund please.",
+      "message_len": 70,
+      "budget_amount": null,
+      "urgency": "unknown",
+      "source": "email",
+      "submitted_at": "2026-07-14T09:31:00"
+    },
+    "signals": {
+      "valid_email": 20,
+      "billing": 8,
+      "detailed_message": 10,
+      "urgency": 5
+    }
+  },
+  {
+    "lead_id": "L-1004",
+    "category": "spam",
+    "service_line": "marketing_web",
+    "tier": "disqualified",
+    "score": 0,
+    "summary": "[DISQUALIFIED] spam — marketing web, urgent, offers@rank-boost-seo.biz",
+    "suggested_reply": "",
+    "classification_confidence": 0.95,
+    "validation": {
+      "confidence": 0.87,
+      "needs_review": false,
+      "reasons": [
+        "Classified as spam with high confidence — auto-filed."
+      ],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1004",
+      "name": "Growth Team",
+      "email": "offers@rank-boost-seo.biz",
+      "email_valid": true,
+      "phone": "",
+      "phone_valid": false,
+      "service_type": "",
+      "message": "We guarantee traffic and rank #1 on Google. Buy backlinks now — click here https://bit.ly/seo-blast to make money fast!",
+      "message_len": 119,
+      "budget_amount": null,
+      "urgency": "urgent",
+      "source": "contact_form",
+      "submitted_at": "2026-07-14T09:40:00"
+    },
+    "signals": {
+      "spam": true
+    }
+  },
+  {
+    "lead_id": "L-1005",
+    "category": "unclear",
+    "service_line": "unknown",
+    "tier": "disqualified",
+    "score": 0,
+    "summary": "[DISQUALIFIED] unclear — unknown (no valid email)",
+    "suggested_reply": "Hi There, thanks for your message — I want to make sure it reaches the right person, so I'll review and follow up soon.",
+    "classification_confidence": 0.25,
+    "validation": {
+      "confidence": 0.15,
+      "needs_review": true,
+      "reasons": [
+        "No valid contact (email or phone) — cannot follow up.",
+        "Low classification confidence (0.25) for category 'unclear'.",
+        "Intent unclear from the message.",
+        "Message too thin to act on confidently."
+      ],
+      "checks": {
+        "reachable_contact": false,
+        "email_valid": false,
+        "classification_confident": false,
+        "category_known": false,
+        "has_content": false
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1005",
+      "name": "",
+      "email": "",
+      "email_valid": false,
+      "phone": "",
+      "phone_valid": false,
+      "service_type": "",
+      "message": "hi",
+      "message_len": 2,
+      "budget_amount": null,
+      "urgency": "unknown",
+      "source": "website_form",
+      "submitted_at": "2026-07-14T09:48:00"
+    },
+    "signals": {
+      "no_reachable_contact": -10,
+      "thin_message": -5,
+      "urgency": 5
+    }
+  },
+  {
+    "lead_id": "L-1006",
+    "category": "new_service_inquiry",
+    "service_line": "general",
+    "tier": "warm",
+    "score": 53,
+    "summary": "[WARM] new service inquiry — Roof repair, urgent (no valid email)",
+    "suggested_reply": "Hi Tom Baker, thanks for reaching out about Roof repair. I'd love to help — could you share a couple of details (timing and what you're hoping for) so I can point you to the right option? Happy to hop on a quick call as well.",
+    "classification_confidence": 0.68,
+    "validation": {
+      "confidence": 0.568,
+      "needs_review": true,
+      "reasons": [
+        "No valid contact (email or phone) — cannot follow up.",
+        "Email present but malformed: 'tom.baker[at]outlook'."
+      ],
+      "checks": {
+        "reachable_contact": false,
+        "email_valid": false,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1006",
+      "name": "Tom Baker",
+      "email": "tom.baker[at]outlook",
+      "email_valid": false,
+      "phone": "",
+      "phone_valid": false,
+      "service_type": "Roof repair",
+      "message": "Need a quote to fix a leaking roof after the storm. Fairly urgent.",
+      "message_len": 66,
+      "budget_amount": null,
+      "urgency": "urgent",
+      "source": "website_form",
+      "submitted_at": "2026-07-14T09:55:00"
+    },
+    "signals": {
+      "no_reachable_contact": -10,
+      "new_inquiry": 20,
+      "named_service": 8,
+      "detailed_message": 10,
+      "urgency": 25
+    }
+  },
+  {
+    "lead_id": "L-1007",
+    "category": "careers_or_vendor",
+    "service_line": "general",
+    "tier": "disqualified",
+    "score": 5,
+    "summary": "[DISQUALIFIED] careers or vendor — general, hr@staffingpartners.com",
+    "suggested_reply": "Hi Recruiter, thanks for your message — I want to make sure it reaches the right person, so I'll review and follow up soon.",
+    "classification_confidence": 0.95,
+    "validation": {
+      "confidence": 0.87,
+      "needs_review": false,
+      "reasons": [],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1007",
+      "name": "Recruiter",
+      "email": "hr@staffingpartners.com",
+      "email_valid": true,
+      "phone": "",
+      "phone_valid": false,
+      "service_type": "",
+      "message": "Hello, I have a resume of a candidate and would like to discuss a partnership / vendor agreement with your agency.",
+      "message_len": 114,
+      "budget_amount": null,
+      "urgency": "unknown",
+      "source": "email",
+      "submitted_at": "2026-07-14T10:03:00"
+    },
+    "signals": {
+      "not_a_buyer": true
+    }
+  },
+  {
+    "lead_id": "L-1008",
+    "category": "spam",
+    "service_line": "marketing_web",
+    "tier": "disqualified",
+    "score": 0,
+    "summary": "[DISQUALIFIED] spam — Investment opportunity, jrivera@protonmail.com",
+    "suggested_reply": "",
+    "classification_confidence": 0.55,
+    "validation": {
+      "confidence": 0.69,
+      "needs_review": true,
+      "reasons": [
+        "Possible spam but not certain — confirm before discarding."
+      ],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1008",
+      "name": "J. Rivera",
+      "email": "jrivera@protonmail.com",
+      "email_valid": true,
+      "phone": "3055550110",
+      "phone_valid": true,
+      "service_type": "Investment opportunity",
+      "message": "Great crypto investment opportunity for your business — but also, do you do bookkeeping automation? Interested if so.",
+      "message_len": 117,
+      "budget_amount": null,
+      "urgency": "unknown",
+      "source": "contact_form",
+      "submitted_at": "2026-07-14T10:11:00"
+    },
+    "signals": {
+      "spam": true
+    }
+  },
+  {
+    "lead_id": "L-1009",
+    "category": "new_service_inquiry",
+    "service_line": "legal",
+    "tier": "hot",
+    "score": 100,
+    "summary": "[HOT] new service inquiry — Contract review (legal), soon, ~3000 budget, karen.whitfield@lawmail.com",
+    "suggested_reply": "Hi Karen Whitfield, thanks for reaching out about Contract review (legal). I'd love to help — could you share a couple of details (timing and what you're hoping for) so I can point you to the right option? Happy to hop on a quick call as well.",
+    "classification_confidence": 0.86,
+    "validation": {
+      "confidence": 0.916,
+      "needs_review": false,
+      "reasons": [],
+      "checks": {
+        "reachable_contact": true,
+        "email_valid": true,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1009",
+      "name": "Karen Whitfield",
+      "email": "karen.whitfield@lawmail.com",
+      "email_valid": true,
+      "phone": "16465550173",
+      "phone_valid": true,
+      "service_type": "Contract review (legal)",
+      "message": "Our small law firm needs help setting up a client intake automation and CRM. We have a real budget (~$3,000) and want to start next week. Can we book a call?",
+      "message_len": 157,
+      "budget_amount": 3000.0,
+      "urgency": "soon",
+      "source": "referral",
+      "submitted_at": "2026-07-14T10:19:00"
+    },
+    "signals": {
+      "valid_email": 20,
+      "valid_phone": 15,
+      "new_inquiry": 20,
+      "named_service": 8,
+      "detailed_message": 10,
+      "urgency": 18,
+      "has_budget": 12
+    }
+  },
+  {
+    "lead_id": "L-1010",
+    "category": "new_service_inquiry",
+    "service_line": "home_care",
+    "tier": "warm",
+    "score": 53,
+    "summary": "[WARM] new service inquiry — Home care, urgent (no valid email)",
+    "suggested_reply": "Hi Grace Lee, thanks for reaching out about Home care. I'd love to help — could you share a couple of details (timing and what you're hoping for) so I can point you to the right option? Happy to hop on a quick call as well.",
+    "classification_confidence": 0.68,
+    "validation": {
+      "confidence": 0.568,
+      "needs_review": true,
+      "reasons": [
+        "No valid contact (email or phone) — cannot follow up.",
+        "Email present but malformed: 'not-an-email'."
+      ],
+      "checks": {
+        "reachable_contact": false,
+        "email_valid": false,
+        "classification_confident": true,
+        "category_known": true,
+        "has_content": true
+      }
+    },
+    "normalized": {
+      "lead_id": "L-1010",
+      "name": "Grace Lee",
+      "email": "not-an-email",
+      "email_valid": false,
+      "phone": "",
+      "phone_valid": false,
+      "service_type": "Home care",
+      "message": "URGENT: my father needs in-home nursing today, please help immediately.",
+      "message_len": 71,
+      "budget_amount": null,
+      "urgency": "urgent",
+      "source": "website_form",
+      "submitted_at": "2026-07-14T10:27:00"
+    },
+    "signals": {
+      "no_reachable_contact": -10,
+      "new_inquiry": 20,
+      "named_service": 8,
+      "detailed_message": 10,
+      "urgency": 25
+    }
+  }
+]

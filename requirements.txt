@@ -1,0 +1,4 @@
+# Offline mode (default) needs NOTHING beyond the Python 3.9+ standard library.
+#
+# Only install this if you want the production LLM backend (--mode openai):
+openai>=1.0.0

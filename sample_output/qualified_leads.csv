@@ -1,0 +1,7 @@
+lead_id,name,email,phone,category,service_line,tier,score,confidence,needs_review,urgency,budget_amount,summary,review_reasons
+L-1001,Maria Alvarez,maria.alvarez@gmail.com,4155550192,new_service_inquiry,home_care,hot,100,0.808,False,urgent,1500.0,"[HOT] new service inquiry — In-home elderly care, urgent, ~1500 budget, maria.alvarez@gmail.com",
+L-1002,Daniel Cho,dcho@work-mail.co,2125550148,new_service_inquiry,cleaning,hot,91,0.93,False,soon,,"[HOT] new service inquiry — Office cleaning, soon, dcho@work-mail.co",
+L-1003,Priya N.,priya@example.com,,billing_question,general,cold,43,0.87,False,unknown,,"[COLD] billing question — general, priya@example.com",
+L-1004,Growth Team,offers@rank-boost-seo.biz,,spam,marketing_web,disqualified,0,0.87,False,urgent,,"[DISQUALIFIED] spam — marketing web, urgent, offers@rank-boost-seo.biz",Classified as spam with high confidence — auto-filed.
+L-1007,Recruiter,hr@staffingpartners.com,,careers_or_vendor,general,disqualified,5,0.87,False,unknown,,"[DISQUALIFIED] careers or vendor — general, hr@staffingpartners.com",
+L-1009,Karen Whitfield,karen.whitfield@lawmail.com,16465550173,new_service_inquiry,legal,hot,100,0.916,False,soon,3000.0,"[HOT] new service inquiry — Contract review (legal), soon, ~3000 budget, karen.whitfield@lawmail.com",

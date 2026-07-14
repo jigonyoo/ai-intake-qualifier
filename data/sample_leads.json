@@ -1,0 +1,122 @@
+[
+  {
+    "lead_id": "L-1001",
+    "submitted_at": "2026-07-14T09:12:00",
+    "name": "Maria Alvarez",
+    "email": "maria.alvarez@gmail.com",
+    "phone": "(415) 555-0192",
+    "service_type": "In-home elderly care",
+    "message": "Hi, I need a caregiver for my 82-year-old mother a few days a week. She needs help with meals and medication. We'd like to start as soon as possible. Budget around $1,500/month.",
+    "budget": "$1,500/month",
+    "timeline": "asap",
+    "source": "website_form"
+  },
+  {
+    "lead_id": "L-1002",
+    "submitted_at": "2026-07-14T09:20:00",
+    "name": "Daniel Cho",
+    "email": "dcho@work-mail.co",
+    "phone": "212-555-0148",
+    "service_type": "Office cleaning",
+    "message": "Looking for a weekly office cleaning service for a 2,000 sq ft space. Can you send pricing this week?",
+    "budget": "",
+    "timeline": "this week",
+    "source": "google"
+  },
+  {
+    "lead_id": "L-1003",
+    "submitted_at": "2026-07-14T09:31:00",
+    "name": "Priya N.",
+    "email": "priya@example.com",
+    "phone": "",
+    "service_type": "",
+    "message": "I was charged twice on my last invoice #4471 and need a refund please.",
+    "budget": "",
+    "timeline": "",
+    "source": "email"
+  },
+  {
+    "lead_id": "L-1004",
+    "submitted_at": "2026-07-14T09:40:00",
+    "name": "Growth Team",
+    "email": "offers@rank-boost-seo.biz",
+    "phone": "",
+    "service_type": "",
+    "message": "We guarantee traffic and rank #1 on Google. Buy backlinks now — click here https://bit.ly/seo-blast to make money fast!",
+    "budget": "",
+    "timeline": "",
+    "source": "contact_form"
+  },
+  {
+    "lead_id": "L-1005",
+    "submitted_at": "2026-07-14T09:48:00",
+    "name": "",
+    "email": "",
+    "phone": "",
+    "service_type": "",
+    "message": "hi",
+    "budget": "",
+    "timeline": "",
+    "source": "website_form"
+  },
+  {
+    "lead_id": "L-1006",
+    "submitted_at": "2026-07-14T09:55:00",
+    "name": "Tom Baker",
+    "email": "tom.baker[at]outlook",
+    "phone": "",
+    "service_type": "Roof repair",
+    "message": "Need a quote to fix a leaking roof after the storm. Fairly urgent.",
+    "budget": "",
+    "timeline": "urgent",
+    "source": "website_form"
+  },
+  {
+    "lead_id": "L-1007",
+    "submitted_at": "2026-07-14T10:03:00",
+    "name": "Recruiter",
+    "email": "hr@staffingpartners.com",
+    "phone": "",
+    "service_type": "",
+    "message": "Hello, I have a resume of a candidate and would like to discuss a partnership / vendor agreement with your agency.",
+    "budget": "",
+    "timeline": "",
+    "source": "email"
+  },
+  {
+    "lead_id": "L-1008",
+    "submitted_at": "2026-07-14T10:11:00",
+    "name": "J. Rivera",
+    "email": "jrivera@protonmail.com",
+    "phone": "305-555-0110",
+    "service_type": "Investment opportunity",
+    "message": "Great crypto investment opportunity for your business — but also, do you do bookkeeping automation? Interested if so.",
+    "budget": "",
+    "timeline": "",
+    "source": "contact_form"
+  },
+  {
+    "lead_id": "L-1009",
+    "submitted_at": "2026-07-14T10:19:00",
+    "name": "Karen Whitfield",
+    "email": "karen.whitfield@lawmail.com",
+    "phone": "+1-646-555-0173",
+    "service_type": "Contract review (legal)",
+    "message": "Our small law firm needs help setting up a client intake automation and CRM. We have a real budget (~$3,000) and want to start next week. Can we book a call?",
+    "budget": "~$3,000",
+    "timeline": "next week",
+    "source": "referral"
+  },
+  {
+    "lead_id": "L-1010",
+    "submitted_at": "2026-07-14T10:27:00",
+    "name": "Grace Lee",
+    "email": "not-an-email",
+    "phone": "abc",
+    "service_type": "Home care",
+    "message": "URGENT: my father needs in-home nursing today, please help immediately.",
+    "budget": "",
+    "timeline": "today",
+    "source": "website_form"
+  }
+]
